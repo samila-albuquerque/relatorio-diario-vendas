@@ -29,6 +29,7 @@ A solução simula um cenário real com uma tabela de compras estruturada da seg
 ```sql
 CALL RelatorioDiarioCompras();
 
+
 📬 Contato
 
 Desenvolvido por Sâmila Albuquerque.
